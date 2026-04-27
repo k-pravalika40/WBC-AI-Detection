@@ -1,0 +1,43 @@
+# --- Python / Backend ---
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/venv/
+
+# --- Deep Learning Models (DO NOT PUSH LARGE FILES) ---
+# These are often >100MB and will cause your git push to fail.
+# It is better to upload these to Google Drive and link them in your README.
+*.h5
+*.pth
+*.pkl
+backend/models/*.h5
+backend/models/*.pth
+
+# --- Node.js / Frontend ---
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+frontend/build/
+frontend/dist/
+
+# --- Environment Variables & Secrets ---
+# Never push your API keys or secret tokens!
+.env
+.flaskenv
+backend/.env
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Project Specific ---
+backend/uploads/*
+!backend/uploads/.gitkeep

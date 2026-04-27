@@ -1,0 +1,20 @@
+# --- Web Framework & API ---
+flask
+flask-cors
+requests
+
+# --- Deep Learning Engine ---
+tensorflow
+torch
+torchvision
+numpy
+
+# --- Image Processing & Analytics ---
+opencv-python
+Pillow
+pandas
+matplotlib
+
+# --- Deployment Utilities ---
+gunicorn
+h5py
